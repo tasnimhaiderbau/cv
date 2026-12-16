@@ -1,0 +1,7 @@
+ACADEMIC CV PDF PLACEMENT
+=========================
+Place your finalized, verified CV PDF in this folder with the exact filename:
+  Tasnim_Haider_Academic_CV.pdf
+
+Once placed here, the 'Download Academic CV [PDF]' button in the website sidebar
+will automatically download your PDF directly.
