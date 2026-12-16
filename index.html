@@ -68,9 +68,6 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Subtle Scroll Progress Indicator -->
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-
   <!-- Mobile Top Header -->
   <header class="mobile-header">
     <div class="mobile-brand">
@@ -78,8 +75,8 @@
         src="assets/images/profile-portrait.jpg"
         alt="Portrait of Tasnim Haider"
         class="mobile-avatar"
-        width="40"
-        height="40"
+        width="38"
+        height="38"
       />
       <div>
         <span class="mobile-name">Tasnim Haider</span>
@@ -94,7 +91,7 @@
       aria-controls="sidebar"
       aria-label="Open navigation menu"
     >
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
         <line x1="3" y1="6" x2="21" y2="6"></line>
         <line x1="3" y1="12" x2="21" y2="12"></line>
         <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -119,14 +116,14 @@
             />
           </div>
           <h1 class="profile-name">Tasnim Haider</h1>
-          <p class="profile-title">Veterinarian &amp; Microbiology Researcher</p>
+          <p class="profile-title">Veterinarian and Microbiology Researcher</p>
           <p class="profile-affiliation">
             Department of Microbiology and Hygiene<br />
             Bangladesh Agricultural University (BAU)
           </p>
           <div class="profile-credentials">
             <span>DVM (BAU)</span>
-            <span class="cred-dot" aria-hidden="true"></span>
+            <span aria-hidden="true">&bull;</span>
             <span>MS (Microbiology)</span>
           </div>
         </div>
@@ -134,10 +131,10 @@
         <nav class="sidebar-nav" aria-label="Primary sections">
           <a href="#overview" class="nav-link active" data-section="overview">
             <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
-              <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
-              <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
-              <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+              <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1"></rect>
             </svg>
             <span>Overview &amp; About</span>
           </a>
@@ -155,8 +152,7 @@
               <line x1="16" y1="13" x2="8" y2="13"></line>
               <line x1="16" y1="17" x2="8" y2="17"></line>
             </svg>
-            <span>Publications</span>
-            <span class="nav-count">8</span>
+            <span>Publications (8)</span>
           </a>
           <a href="#education" class="nav-link" data-section="education">
             <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -170,7 +166,7 @@
               <path d="M9 3h6"></path>
               <path d="M10 3v6.5L4.5 19a1.5 1.5 0 0 0 1.3 2.2h12.4a1.5 1.5 0 0 0 1.3-2.2L14 9.5V3"></path>
             </svg>
-            <span>Lab &amp; Computational</span>
+            <span>Lab &amp; Computational Skills</span>
           </a>
           <a href="#internship" class="nav-link" data-section="internship">
             <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -192,7 +188,7 @@
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
-            <span>Contact &amp; Referees</span>
+            <span>Contact</span>
           </a>
         </nav>
       </div>
@@ -234,41 +230,25 @@
       </div>
     </aside>
 
-    <!-- Main Academic Content -->
+    <!-- Main Academic Content with Distinct Alternating Section Bands -->
     <main class="main-content" id="main-content">
       <!-- 01. Overview & About -->
       <section id="overview" class="section-band band-light" aria-labelledby="overview-heading">
         <div class="section-inner">
-          <div class="hero-banner reveal">
+          <div class="hero-banner">
+            <div class="hero-accent-bar" aria-hidden="true"></div>
             <div class="hero-banner-inner">
-              <div class="hero-top-meta">
-                <span class="eyebrow">01 &bull; RESEARCH PROFILE &bull; MYMENSINGH, BANGLADESH</span>
-                <span class="availability-pill">
-                  <span class="status-dot" aria-hidden="true"></span>
-                  Seeking Fully Funded International PhD
-                </span>
-              </div>
+              <p class="eyebrow">01 &bull; OVERVIEW &amp; PHD RESEARCH PROFILE &bull; MYMENSINGH, BANGLADESH</p>
               <h2 id="overview-heading" class="hero-heading">
                 Molecular Microbiology &amp; Genomics &bull; Veterinary Public Health &amp; One Health Research
               </h2>
               <p class="hero-lead">
                 Integrating veterinary clinical training with phenotypic microbiology and whole-genome sequencing to investigate antimicrobial resistance (AMR), bacterial pathogenesis, and zoonotic pathogens. Seeking fully funded international PhD opportunities.
               </p>
-              <div class="hero-actions">
-                <a href="#thesis" class="btn-hero-primary">
-                  <span>Explore Master's Thesis</span>
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-                <a href="#publications" class="btn-hero-ghost">View Publications (8)</a>
-                <a href="#contact" class="btn-hero-ghost">Contact &amp; References</a>
-              </div>
             </div>
           </div>
 
-          <div class="kpi-strip reveal" role="list" aria-label="Academic Summary Highlights">
+          <div class="kpi-strip" role="list" aria-label="Academic Summary Highlights">
             <div class="kpi-item" role="listitem">
               <span class="kpi-label">Research Experience</span>
               <strong class="kpi-value">3+ Years</strong>
@@ -291,11 +271,8 @@
             </div>
           </div>
 
-          <div class="card bio-card reveal">
-            <div class="card-header-inline">
-              <h3 class="card-subtitle">Academic Biography &amp; Research Focus</h3>
-              <span class="inline-chip mono-text">DVM &rarr; MS Microbiology</span>
-            </div>
+          <div class="card bio-card">
+            <h3 class="card-subtitle">Academic Biography &amp; Research Focus</h3>
             <p>
               I am a veterinarian (Doctor of Veterinary Medicine, DVM) and microbiology researcher in the Department of Microbiology and Hygiene at Bangladesh Agricultural University (BAU), Mymensingh (MS in Microbiology, 2025–2026). My academic training bridges companion- and food-animal clinical practice with benchtop bacteriology, antimicrobial susceptibility testing (AST), molecular diagnostics, and whole-genome sequence (WGS) analysis.
             </p>
@@ -332,7 +309,7 @@
       <!-- 02. Master's Thesis -->
       <section id="thesis" class="section-band band-tinted" aria-labelledby="thesis-heading">
         <div class="section-inner">
-          <div class="section-header reveal">
+          <div class="section-header">
             <div class="section-title-group">
               <span class="section-kicker">02 &bull; RESEARCH CASE STUDY</span>
               <h2 id="thesis-heading" class="section-title">Master's Thesis Research</h2>
@@ -341,7 +318,7 @@
             <span class="status-badge status-published">Completed &bull; August 2026</span>
           </div>
 
-          <div class="card thesis-card reveal">
+          <div class="card thesis-card">
             <div class="thesis-grid">
               <div class="thesis-body">
                 <span class="block-label">Thesis Title</span>
@@ -351,25 +328,6 @@
                 <p class="thesis-summary">
                   This completed study investigated oropharyngeal carriage of <em>Klebsiella pneumoniae</em> in domestic cats in Dhaka and Mymensingh, integrating bacteriological identification, PCR confirmation, antimicrobial susceptibility testing, biofilm and virulence profiling, and whole-genome sequencing of one representative isolate.
                 </p>
-
-                <div class="thesis-mini-metrics">
-                  <div class="mini-metric">
-                    <strong class="mono-text">112</strong>
-                    <span>Feline Swabs</span>
-                  </div>
-                  <div class="mini-metric">
-                    <strong class="mono-text">24 (21.43%)</strong>
-                    <span>Confirmed Isolates</span>
-                  </div>
-                  <div class="mini-metric">
-                    <strong class="mono-text">45.8%</strong>
-                    <span>MDR Rate</span>
-                  </div>
-                  <div class="mini-metric">
-                    <strong class="mono-text">ST1962</strong>
-                    <span>WGS Lineage</span>
-                  </div>
-                </div>
 
                 <div class="workflow-tags">
                   <span class="chip-tech">112 Feline Samples</span>
@@ -381,11 +339,7 @@
 
                 <div class="thesis-actions">
                   <button type="button" class="btn-secondary" id="openThesisModalBtn">
-                    <span>Explore Full Thesis</span>
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
+                    Explore Thesis
                   </button>
                 </div>
               </div>
@@ -395,7 +349,6 @@
                   type="button"
                   class="figure-zoom-trigger"
                   data-img="assets/images/conference-poster-p81.jpg"
-                  data-caption="Scientific poster presentation P-81 on Klebsiella pneumoniae isolated from domestic cats."
                   aria-label="View scientific poster photograph"
                 >
                   <img
@@ -403,13 +356,6 @@
                     alt="Tasnim Haider standing beside scientific poster P-81 on Klebsiella pneumoniae from cats"
                     loading="lazy"
                   />
-                  <span class="zoom-pill" aria-hidden="true">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                      <circle cx="11" cy="11" r="8"></circle>
-                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    </svg>
-                    Inspect Poster
-                  </span>
                 </button>
               </figure>
             </div>
@@ -420,7 +366,7 @@
       <!-- 03. Publications & Research Pipeline -->
       <section id="publications" class="section-band band-light" aria-labelledby="publications-heading">
         <div class="section-inner">
-          <div class="section-header reveal">
+          <div class="section-header">
             <div class="section-title-group">
               <span class="section-kicker">03 &bull; SCHOLARLY OUTPUT</span>
               <h2 id="publications-heading" class="section-title">Publications, Manuscripts &amp; Ongoing Research</h2>
@@ -428,28 +374,28 @@
             </div>
           </div>
 
-          <div class="filter-bar reveal" role="tablist" aria-label="Filter publications by status">
+          <div class="filter-bar" role="tablist" aria-label="Filter publications by status">
             <button type="button" class="filter-btn active" data-pub-filter="all" role="tab" aria-selected="true">
-              All Records <span class="filter-count">8</span>
+              All Records (8)
             </button>
             <button type="button" class="filter-btn" data-pub-filter="published" role="tab" aria-selected="false">
-              Published <span class="filter-count">2</span>
+              Published (2)
             </button>
             <button type="button" class="filter-btn" data-pub-filter="accepted" role="tab" aria-selected="false">
-              Accepted <span class="filter-count">1</span>
+              Accepted (1)
             </button>
             <button type="button" class="filter-btn" data-pub-filter="under-review" role="tab" aria-selected="false">
-              Under Review <span class="filter-count">1</span>
+              Under Review (1)
             </button>
             <button type="button" class="filter-btn" data-pub-filter="submitted" role="tab" aria-selected="false">
-              Submitted <span class="filter-count">1</span>
+              Submitted (1)
             </button>
             <button type="button" class="filter-btn" data-pub-filter="ongoing" role="tab" aria-selected="false">
-              Ongoing Research <span class="filter-count">3</span>
+              Ongoing Research (3)
             </button>
           </div>
 
-          <div id="publicationsContainer" class="pub-groups-container reveal">
+          <div id="publicationsContainer" class="pub-groups-container">
             <!-- Rendered dynamically from SITE_DATA in script.js -->
           </div>
         </div>
@@ -458,7 +404,7 @@
       <!-- 04. Education -->
       <section id="education" class="section-band band-tinted" aria-labelledby="education-heading">
         <div class="section-inner">
-          <div class="section-header reveal">
+          <div class="section-header">
             <div class="section-title-group">
               <span class="section-kicker">04 &bull; ACADEMIC CREDENTIALS</span>
               <h2 id="education-heading" class="section-title">Education &amp; Academic Standing</h2>
@@ -466,9 +412,8 @@
             </div>
           </div>
 
-          <div class="timeline-list reveal">
+          <div class="timeline-list">
             <article class="card timeline-card">
-              <div class="timeline-node" aria-hidden="true"></div>
               <div class="timeline-header">
                 <div>
                   <h3 class="degree-title">Master of Science (MS) in Microbiology</h3>
@@ -479,8 +424,8 @@
                 <span class="period-badge mono-text">2025 – 2026 (Completed)</span>
               </div>
               <div class="degree-metrics">
-                <span class="metric-pill metric-pill-highlight">
-                  <strong>Current coursework CGPA (thesis semester excluded):</strong> 3.938 / 4.00; <em>final result pending</em>
+                <span class="metric-pill">
+                  <strong>Current coursework CGPA (thesis semester excluded):</strong> 3.938 / 4.00 ;  <em>final result pending</em>
                 </span>
                 <span class="metric-pill mono-text">Institutional Session: 2018–2019</span>
               </div>
@@ -490,7 +435,6 @@
             </article>
 
             <article class="card timeline-card">
-              <div class="timeline-node" aria-hidden="true"></div>
               <div class="timeline-header">
                 <div>
                   <h3 class="degree-title">Doctor of Veterinary Medicine (DVM)</h3>
@@ -501,7 +445,7 @@
                 <span class="period-badge mono-text">2019 – 2025</span>
               </div>
               <div class="degree-metrics">
-                <span class="metric-pill metric-pill-highlight">
+                <span class="metric-pill">
                   <strong>Final CGPA:</strong> 3.423 / 4.00
                 </span>
                 <span class="metric-pill">Five-Year Professional Curriculum</span>
@@ -512,7 +456,6 @@
             </article>
 
             <article class="card timeline-card">
-              <div class="timeline-node timeline-node-muted" aria-hidden="true"></div>
               <div class="timeline-header">
                 <div>
                   <h3 class="degree-title">Language Proficiency &amp; Medium of Instruction</h3>
@@ -532,7 +475,7 @@
       <!-- 05. Laboratory, Computational & Technical Skills -->
       <section id="skills" class="section-band band-light" aria-labelledby="skills-heading">
         <div class="section-inner">
-          <div class="section-header reveal">
+          <div class="section-header">
             <div class="section-title-group">
               <span class="section-kicker">05 &bull; TECHNICAL COMPETENCIES</span>
               <h2 id="skills-heading" class="section-title">Laboratory, Molecular &amp; Computational Skills</h2>
@@ -540,18 +483,10 @@
             </div>
           </div>
 
-          <div class="skills-grid reveal">
+          <div class="skills-grid">
             <div class="card skill-card">
               <div class="skill-card-head">
-                <div class="skill-head-top">
-                  <span class="skill-domain-tag">Wet-Lab Bacteriology</span>
-                  <span class="skill-icon-wrap" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                      <path d="M9 3h6"></path>
-                      <path d="M10 3v6.5L4.5 19a1.5 1.5 0 0 0 1.3 2.2h12.4a1.5 1.5 0 0 0 1.3-2.2L14 9.5V3"></path>
-                    </svg>
-                  </span>
-                </div>
+                <span class="skill-domain-tag">Wet-Lab Bacteriology</span>
                 <h3>Classical &amp; Phenotypic Microbiology</h3>
               </div>
               <ul class="chip-grid">
@@ -568,24 +503,7 @@
 
             <div class="card skill-card">
               <div class="skill-card-head">
-                <div class="skill-head-top">
-                  <span class="skill-domain-tag">Molecular &amp; Genomics</span>
-                  <span class="skill-icon-wrap" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                      <path d="M2 15c6.667-6 13.333 0 20-6"></path>
-                      <path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"></path>
-                      <path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"></path>
-                      <path d="M17 6l-2.5-2.5"></path>
-                      <path d="M14 8l-1-1"></path>
-                      <path d="M7 18l2.5 2.5"></path>
-                      <path d="M3.5 14.5l.5.5"></path>
-                      <path d="M20 9l.5.5"></path>
-                      <path d="M6.5 12.5l1 1"></path>
-                      <path d="M16.5 10.5l1 1"></path>
-                      <path d="M10 16l1.5 1.5"></path>
-                    </svg>
-                  </span>
-                </div>
+                <span class="skill-domain-tag">Molecular &amp; Genomics</span>
                 <h3>Molecular Diagnostics &amp; Sequencing</h3>
               </div>
               <ul class="chip-grid">
@@ -601,15 +519,7 @@
 
             <div class="card skill-card">
               <div class="skill-card-head">
-                <div class="skill-head-top">
-                  <span class="skill-domain-tag">Bioinformatics &amp; Data</span>
-                  <span class="skill-icon-wrap" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                      <polyline points="16 18 22 12 16 6"></polyline>
-                      <polyline points="8 6 2 12 8 18"></polyline>
-                    </svg>
-                  </span>
-                </div>
+                <span class="skill-domain-tag">Bioinformatics &amp; Data</span>
                 <h3>Computational &amp; Statistical Tools</h3>
               </div>
               <ul class="chip-grid mono-chips">
@@ -626,16 +536,7 @@
 
             <div class="card skill-card skill-card-secondary">
               <div class="skill-card-head">
-                <div class="skill-head-top">
-                  <span class="skill-domain-tag tag-neutral">Additional Technical Interests</span>
-                  <span class="skill-icon-wrap skill-icon-neutral" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                      <rect x="2" y="3" width="20" height="14" rx="2"></rect>
-                      <line x1="8" y1="21" x2="16" y2="21"></line>
-                      <line x1="12" y1="17" x2="12" y2="21"></line>
-                    </svg>
-                  </span>
-                </div>
+                <span class="skill-domain-tag tag-neutral">Additional Technical Interests</span>
                 <h3>Digital, Web &amp; Design Interests</h3>
               </div>
               <p class="skill-card-note">
@@ -655,16 +556,16 @@
       <!-- 06. Veterinary Clinical Internship -->
       <section id="internship" class="section-band band-tinted" aria-labelledby="internship-heading">
         <div class="section-inner">
-          <div class="section-header reveal">
+          <div class="section-header">
             <div class="section-title-group">
               <span class="section-kicker">06 &bull; CLINICAL &amp; FIELD TRAINING</span>
               <h2 id="internship-heading" class="section-title">Veterinary Clinical &amp; Diagnostic Internship</h2>
               <p class="section-desc">Six-month supervised DVM student clinical and field training across national veterinary institutions</p>
             </div>
-            <span class="period-badge mono-text">6-Month DVM Rotation</span>
+            <span class="period-badge">6-Month DVM Rotation</span>
           </div>
 
-          <div class="card internship-card reveal">
+          <div class="card internship-card">
             <h3 class="card-subtitle">Supervised Practical &amp; Diagnostic Exposure</h3>
             <ul class="clean-bullet-list exposure-list">
               <li>Veterinary clinical examination and animal handling</li>
@@ -681,72 +582,69 @@
             </p>
           </div>
 
-          <div class="card host-institutions-card reveal">
+          <div class="card host-institutions-card">
             <div class="host-card-heading">
               <div>
-                <span class="block-label">Clinical &amp; Field Placement Network</span>
+                <span class="block-label">Clinical &amp; field placement network</span>
                 <h3 class="card-subtitle">Participating Host Institutions</h3>
               </div>
-              <span class="host-count">12 Institutions</span>
+              <span class="host-count">12 institutions</span>
             </div>
             <div class="host-institutions-grid">
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-cdil.png" alt="Central Disease Investigation Laboratory logo" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-cdil.png" alt="Central Disease Investigation Laboratory logo" loading="lazy"></span>
                 <h4>Central Disease Investigation Laboratory (CDIL)</h4>
               </article>
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-bvc.png" alt="Bangladesh Veterinary Council logo" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-bvc.png" alt="Bangladesh Veterinary Council logo" loading="lazy"></span>
                 <h4>Bangladesh Veterinary Council (BVC)</h4>
               </article>
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-national-zoo.png" alt="Bangladesh National Zoo logo" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-national-zoo.png" alt="Bangladesh National Zoo logo" loading="lazy"></span>
                 <h4>Bangladesh National Zoo</h4>
               </article>
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-lri.png" alt="Livestock Research Institute logo" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-lri.png" alt="Livestock Research Institute logo" loading="lazy"></span>
                 <h4>Livestock Research Institute</h4>
               </article>
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-dls.png" alt="Department of Livestock Services emblem" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-dls.png" alt="Department of Livestock Services emblem" loading="lazy"></span>
                 <h4>Central Poultry Farm</h4>
               </article>
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-blri.png" alt="Bangladesh Livestock Research Institute logo" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-blri.png" alt="Bangladesh Livestock Research Institute logo" loading="lazy"></span>
                 <h4>Bangladesh Livestock Research Institute (BLRI)</h4>
               </article>
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-dls.png" alt="Department of Livestock Services emblem" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-dls.png" alt="Department of Livestock Services emblem" loading="lazy"></span>
                 <h4>Central Cattle Breeding and Dairy Farm</h4>
               </article>
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-cvasu.png" alt="Chattogram Veterinary and Animal Sciences University logo" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-cvasu.png" alt="Chattogram Veterinary and Animal Sciences University logo" loading="lazy"></span>
                 <h4>Teaching and Training Pet Hospital and Research Centre, CVASU</h4>
               </article>
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-dls.png" alt="Department of Livestock Services emblem" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-dls.png" alt="Department of Livestock Services emblem" loading="lazy"></span>
                 <h4>Central Veterinary Hospital</h4>
               </article>
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-dls.png" alt="Department of Livestock Services emblem" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-dls.png" alt="Department of Livestock Services emblem" loading="lazy"></span>
                 <h4>Upazila Livestock Office and Veterinary Hospital, Gouripur</h4>
               </article>
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-military-farm.png" alt="Military Farm Trishal emblem" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-military-farm.png" alt="Military Farm Trishal emblem" loading="lazy"></span>
                 <h4>Military Farm, Trishal</h4>
               </article>
               <article class="host-institution-card">
-                <span class="host-logo-wrap"><img src="assets/images/host-dls.png" alt="Department of Livestock Services emblem" loading="lazy" /></span>
+                <span class="host-logo-wrap"><img src="assets/images/host-dls.png" alt="Department of Livestock Services emblem" loading="lazy"></span>
                 <h4>Upazila Livestock Office and Veterinary Hospital, Mymensingh Sadar</h4>
               </article>
-            </div>
-          </div>
         </div>
       </section>
-
       <!-- 07. Conferences, Awards, Training & Visual Glimpses -->
       <section id="conferences" class="section-band band-light" aria-labelledby="conferences-heading">
         <div class="section-inner">
-          <div class="section-header reveal">
+          <div class="section-header">
             <div class="section-title-group">
               <span class="section-kicker">07 &bull; RECOGNITION &amp; ACADEMIC ACTIVITIES</span>
               <h2 id="conferences-heading" class="section-title">Conferences, Awards &amp; Professional Training</h2>
@@ -754,7 +652,7 @@
             </div>
           </div>
 
-          <div class="two-col-grid reveal">
+          <div class="two-col-grid">
             <div class="card">
               <h3 class="card-subtitle">Awards, Scientific Conferences &amp; Seminars</h3>
               <ul class="record-list">
@@ -811,14 +709,10 @@
             </div>
           </div>
 
-          <!-- Integrated Captionless Visual Glimpse Block -->
-          <div class="glimpse-block reveal">
+          <!-- Integrated Captionless Visual Glimpse Block (No Separate Section / No Tabs / No Captions) -->
+          <div class="glimpse-block">
             <div class="glimpse-header">
-              <div>
-                <span class="block-label">Visual Archive</span>
-                <h3 class="card-subtitle">A Glimpse of Laboratory, Clinical &amp; Conference Work</h3>
-              </div>
-              <span class="glimpse-hint mono-text">Click any image to enlarge</span>
+              <h3 class="card-subtitle">A Glimpse of Laboratory, Clinical &amp; Conference Work</h3>
             </div>
             <div class="glimpse-grid" id="glimpseGrid">
               <!-- Rendered cleanly by script.js -->
@@ -830,7 +724,7 @@
       <!-- 08. Contact & PhD Supervision Inquiry -->
       <section id="contact" class="section-band band-tinted" aria-labelledby="contact-heading">
         <div class="section-inner">
-          <div class="section-header reveal">
+          <div class="section-header">
             <div class="section-title-group">
               <span class="section-kicker">08 &bull; CORRESPONDENCE</span>
               <h2 id="contact-heading" class="section-title">Contact &amp; PhD Supervision Inquiries</h2>
@@ -838,7 +732,7 @@
             </div>
           </div>
 
-          <div class="card contact-card reveal">
+          <div class="card contact-card">
             <div class="contact-grid">
               <div class="contact-owner-block">
                 <span class="block-label">Researcher Contact</span>
@@ -846,38 +740,23 @@
                 <p class="contact-credentials">DVM &bull; MS in Microbiology</p>
                 <div class="email-copy-row">
                   <a href="mailto:tasnim.1901165@bau.edu.bd" class="contact-link mono-text">tasnim.1901165@bau.edu.bd</a>
-                  <button type="button" class="btn-copy" id="copyEmailBtn" aria-label="Copy email address">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                    </svg>
-                    <span>Copy Email</span>
-                  </button>
+                  <button type="button" class="btn-copy" id="copyEmailBtn" aria-label="Copy email address">Copy Email</button>
                 </div>
                 <p class="contact-note">Primary contact for PhD supervision inquiries, graduate admissions, and research collaborations.</p>
               </div>
 
-              <div class="contact-profiles-block">
+              <div>
                 <span class="block-label">Academic Profiles &amp; Affiliation</span>
                 <ul class="contact-links-list">
-                  <li>
-                    <span class="contact-key">ORCID</span>
-                    <a href="https://orcid.org/0009-0000-1037-3044" target="_blank" rel="noopener noreferrer" class="mono-text">0009-0000-1037-3044 &#8599;</a>
-                  </li>
-                  <li>
-                    <span class="contact-key">LinkedIn</span>
-                    <a href="https://www.linkedin.com/in/tasnim-haider-523425350/" target="_blank" rel="noopener noreferrer">linkedin.com/in/tasnim-haider-523425350 &#8599;</a>
-                  </li>
-                  <li>
-                    <span class="contact-key">Department</span>
-                    <span>Department of Microbiology and Hygiene, Bangladesh Agricultural University, Mymensingh, Bangladesh</span>
-                  </li>
+                  <li><strong>ORCID:</strong> <a href="https://orcid.org/0009-0000-1037-3044" target="_blank" rel="noopener noreferrer" class="mono-text">0009-0000-1037-3044</a></li>
+                  <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/tasnim-haider-523425350/" target="_blank" rel="noopener noreferrer">linkedin.com/in/tasnim-haider-523425350</a></li>
+                  <li><strong>Department:</strong> Department of Microbiology and Hygiene, Bangladesh Agricultural University, Mymensingh, Bangladesh</li>
                 </ul>
               </div>
             </div>
           </div>
 
-          <div class="card referees-card reveal">
+          <div class="card referees-card">
             <div class="referees-heading">
               <div>
                 <span class="block-label">ACADEMIC REFERENCES</span>
@@ -891,18 +770,14 @@
                 <h4><a href="https://vmh.bau.edu.bd/profile/VMH1011" target="_blank" rel="noopener noreferrer">Prof. Dr. KHM Nazmul Hussain Nazir</a></h4>
                 <p class="referee-designation">Professor</p>
                 <p class="referee-affiliation">Department of Microbiology and Hygiene, Bangladesh Agricultural University, Mymensingh, Bangladesh</p>
-                <a class="referee-profile-link" href="https://vmh.bau.edu.bd/profile/VMH1011" target="_blank" rel="noopener noreferrer">
-                  View faculty profile <span aria-hidden="true">&#8599;</span>
-                </a>
+                <a class="referee-profile-link" href="https://vmh.bau.edu.bd/profile/VMH1011" target="_blank" rel="noopener noreferrer">View faculty profile</a>
               </article>
               <article class="referee-card">
                 <span class="referee-role">Thesis Co-supervisor</span>
                 <h4><a href="https://vmh.bau.edu.bd/profile/VMH1015" target="_blank" rel="noopener noreferrer">Prof. Dr. Jayedul Hassan</a></h4>
                 <p class="referee-designation">Professor</p>
                 <p class="referee-affiliation">Department of Microbiology and Hygiene, Faculty of Veterinary Science, Bangladesh Agricultural University, Mymensingh, Bangladesh</p>
-                <a class="referee-profile-link" href="https://vmh.bau.edu.bd/profile/VMH1015" target="_blank" rel="noopener noreferrer">
-                  View faculty profile <span aria-hidden="true">&#8599;</span>
-                </a>
+                <a class="referee-profile-link" href="https://vmh.bau.edu.bd/profile/VMH1015" target="_blank" rel="noopener noreferrer">View faculty profile</a>
               </article>
             </div>
           </div>
@@ -915,16 +790,6 @@
       </section>
     </main>
   </div>
-
-  <!-- Back to Top Button -->
-  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top" hidden>
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-      <polyline points="18 15 12 9 6 15"></polyline>
-    </svg>
-  </button>
-
-  <!-- Toast Notification -->
-  <div class="toast-banner" id="toastBanner" role="status" aria-live="polite" hidden></div>
 
   <!-- Master's Thesis Structured Case Study Modal -->
   <div class="modal-overlay" id="thesisModal" role="dialog" aria-modal="true" aria-labelledby="thesisModalTitle" hidden>
@@ -940,24 +805,12 @@
         <button type="button" class="modal-close" data-close-modal="thesisModal" aria-label="Close thesis case study">&times;</button>
       </div>
 
-      <!-- Sticky Quick-Jump Subnav inside Modal -->
-      <nav class="modal-jump-nav" aria-label="Thesis sections">
-        <a href="#case-sec-1" class="jump-pill">01 Objectives</a>
-        <a href="#case-sec-2" class="jump-pill">02 Methods</a>
-        <a href="#case-sec-3" class="jump-pill">03 Isolation</a>
-        <a href="#case-sec-4" class="jump-pill">04 AST &amp; MDR</a>
-        <a href="#case-sec-5" class="jump-pill">05 Biofilm &amp; Virulence</a>
-        <a href="#case-sec-6" class="jump-pill">06 WGS (ST1962)</a>
-        <a href="#case-sec-7" class="jump-pill">07 Comparative Genomics</a>
-        <a href="#case-sec-8" class="jump-pill">08 Conclusions</a>
-      </nav>
-
-      <div class="modal-body thesis-modal-body" id="thesisModalBody">
+      <div class="modal-body thesis-modal-body">
         <section class="case-overview" aria-label="Thesis overview">
           <div class="case-overview-copy">
-            <span class="case-overline">RESEARCH OVERVIEW</span>
+            <span class="case-overline">EXECUTIVE RESEARCH SUMMARY</span>
             <p>
-              This study provides baseline evidence on feline-associated <em>K. pneumoniae</em> in Bangladesh. It examined the occurrence and antimicrobial susceptibility of isolates recovered from cat oropharyngeal swabs, assessed biofilm-associated phenotypes and selected virulence genes, and used whole-genome sequencing to characterize one representative isolate and compare it with Bangladesh-associated genomes.
+              This completed MS thesis provides baseline microbiological and genomic evidence on feline-associated <em>Klebsiella pneumoniae</em> in Bangladesh. Integrating classical bacteriology, molecular confirmation, phenotypic antimicrobial susceptibility and biofilm profiling, and Illumina whole-genome sequencing with comparative phylogenomics, the work evaluates companion-animal carriage within a One Health framework.
             </p>
           </div>
           <div class="case-supervision">
@@ -976,245 +829,191 @@
           </div>
         </section>
 
-        <div class="case-metric-grid" aria-label="Study at a glance">
-          <div class="case-metric"><strong>112</strong><span>Cat samples</span><small>Oropharyngeal swabs</small></div>
-          <div class="case-metric"><strong>24</strong><span>Confirmed isolates</span><small><em>K. pneumoniae</em></small></div>
-          <div class="case-metric"><strong>21.43%</strong><span>Isolation rate</span><small>24 of 112 samples</small></div>
-          <div class="case-metric"><strong>45.8%</strong><span>MDR isolates</span><small>11 of 24 isolates</small></div>
-          <div class="case-metric"><strong>ST1962</strong><span>Genome sequence type</span><small>One representative isolate</small></div>
+        <div class="case-metric-grid" aria-label="Study scope at a glance">
+          <div class="case-metric"><strong>112</strong><span>Feline Samples</span><small>Oropharyngeal swabs (2 cities)</small></div>
+          <div class="case-metric"><strong>3-Tier ID</strong><span>Confirmation</span><small>Culture, biochemical &amp; PCR</small></div>
+          <div class="case-metric"><strong>CLSI AST</strong><span>Antibiogram</span><small>Susceptibility, MDR &amp; MARI</small></div>
+          <div class="case-metric"><strong>Virulence</strong><span>Phenotype &amp; PCR</span><small>Biofilm &amp; virulence loci</small></div>
+          <div class="case-metric"><strong>WGS</strong><span>Comparative</span><small>NextSeq 2000 &amp; phylogenomics</small></div>
         </div>
 
-        <section class="case-section" id="case-sec-1">
-          <div class="case-section-heading"><span>01</span><h4>Background and study objectives</h4></div>
+        <section class="case-section">
+          <div class="case-section-heading"><span>01</span><h4>Background &amp; Research Objectives</h4></div>
           <p>
-            <em>Klebsiella pneumoniae</em> is an opportunistic pathogen of One Health importance because it can carry antimicrobial-resistance and virulence-associated determinants. Domestic cats share environments closely with people, but detecting the organism in cats does not, by itself, demonstrate disease or transmission to humans. The study therefore focused on characterizing feline-associated isolates without assuming a transmission pathway.
+            <em>Klebsiella pneumoniae</em> is an opportunistic pathogen of One Health significance capable of harboring diverse antimicrobial-resistance and virulence-associated determinants. Because domestic cats live in close contact with humans, characterizing feline-associated strains is essential for understanding potential reservoirs without overstating direct zoonotic transmission.
           </p>
           <ul class="case-bullet-list">
-            <li>Isolate and identify <em>K. pneumoniae</em> from feline oropharyngeal swabs using cultural, biochemical, and PCR-based methods.</li>
-            <li>Determine antimicrobial susceptibility, classify multidrug resistance (MDR), and calculate the multiple antibiotic resistance index (MARI).</li>
-            <li>Assess biofilm-associated phenotypes and selected virulence-associated genes.</li>
-            <li>Sequence one representative isolate and investigate its species identity, sequence type, resistance and virulence determinants, plasmid markers, and phylogenomic relationships.</li>
+            <li>Isolate and confirm <em>K. pneumoniae</em> from feline oropharyngeal swabs using culture-based, biochemical, and targeted PCR assays.</li>
+            <li>Evaluate antimicrobial susceptibility profiles, multidrug resistance (MDR) patterns, and multiple antibiotic resistance index (MARI) trends.</li>
+            <li>Screen biofilm-forming phenotypes and key virulence-associated genetic markers across confirmed isolates.</li>
+            <li>Perform whole-genome sequencing and comparative phylogenomic analysis on a representative isolate alongside regional Bangladesh-associated genomes.</li>
           </ul>
         </section>
 
-        <section class="case-section" id="case-sec-2">
-          <div class="case-section-heading"><span>02</span><h4>Study design and laboratory workflow</h4></div>
+        <section class="case-section">
+          <div class="case-section-heading"><span>02</span><h4>Integrated Laboratory &amp; Bioinformatics Workflow</h4></div>
           <div class="case-method-grid">
             <article class="case-method-card">
               <span>01 / SAMPLING &amp; ISOLATION</span>
-              <p>112 feline oropharyngeal swabs were collected from veterinary clinics in Dhaka (72) and Mymensingh (40). Samples underwent culture-based isolation and purification.</p>
+              <p>Clinic-based collection of 112 feline oropharyngeal swabs across Dhaka and Mymensingh, followed by selective enrichment, colony purification, and morphological screening.</p>
             </article>
             <article class="case-method-card">
-              <span>02 / IDENTIFICATION</span>
-              <p>Colony morphology, Gram staining, biochemical reactions, and carbohydrate fermentation were assessed. PCR targeted 16S rRNA, <em>rpoB</em>, and <em>khe</em>.</p>
+              <span>02 / MOLECULAR IDENTIFICATION</span>
+              <p>Biochemical characterization combined with species-level PCR confirmation targeting 16S rRNA, <em>rpoB</em>, and <em>khe</em> genetic markers.</p>
             </article>
             <article class="case-method-card">
-              <span>03 / PHENOTYPIC PROFILING</span>
-              <p>Kirby–Bauer disk diffusion was used for antimicrobial susceptibility testing. MDR and MARI were assessed, Congo red agar was used for biofilm screening, and PCR screened selected virulence genes.</p>
+              <span>03 / PHENOTYPIC &amp; VIRULENCE ASSAYS</span>
+              <p>Kirby–Bauer disk diffusion interpreted per CLSI M100-2026 guidelines, Congo red agar biofilm screening, and PCR detection of selected virulence determinants.</p>
             </article>
             <article class="case-method-card">
-              <span>04 / GENOMIC ANALYSIS</span>
-              <p>One representative isolate underwent Illumina whole-genome sequencing, de novo assembly, genome annotation, typing, resistome and virulence screening, and comparative genomic analysis.</p>
+              <span>04 / WGS &amp; COMPARATIVE GENOMICS</span>
+              <p>Illumina NextSeq 2000 sequencing, de novo assembly, NCBI PGAP annotation, MLST/capsule/O-antigen typing, resistome/MGE profiling, and FastANI + core-SNP phylogenomics.</p>
             </article>
           </div>
+        </section>
+
+        <section class="case-section">
+          <div class="case-section-heading"><span>03</span><h4>High-Level Takeaways &amp; One Health Significance</h4></div>
+          <p>
+            The study establishes baseline evidence of feline oropharyngeal carriage of <em>K. pneumoniae</em> in urban Bangladesh, revealing notable phenotypic diversity in antimicrobial susceptibility, MDR profiles, and biofilm-associated traits. Whole-genome and comparative phylogenomic analyses contextualized a representative feline isolate against regional Bangladesh-associated genomes, underscoring genetic diversity rather than direct clonal transmission and supporting the inclusion of companion animals in One Health AMR surveillance.
+          </p>
+          <p class="case-source-line">
+            <strong>Pre-Publication Note:</strong> Detailed isolate-level quantitative tables and statistical datasets are currently withheld pending full manuscript publication (genome announcement accepted in ASM <em>Microbiology Resource Announcements</em>). Representative visual workflows and analytical figures are provided below.
+          </p>
+        </section>
+
+        <section class="case-section">
+          <div class="case-section-heading"><span>04</span><h4>Visual Overview &amp; Selected Thesis Figures</h4></div>
+          <p>
+            Click any figure below to inspect the experimental design, laboratory assays, and bioinformatics outputs in full resolution.
+          </p>
+
+          <span class="case-overline" style="margin-top: 1rem;">A. EXPERIMENTAL WORKFLOW &amp; BACTERIAL IDENTIFICATION</span>
           <figure class="case-figure case-figure-featured">
-            <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-workflow.jpg" data-caption="Figure 1. Experimental design and integrated laboratory and genomic workflow." aria-label="Enlarge thesis experimental workflow figure">
-              <img src="assets/images/thesis-workflow.jpg" alt="Experimental workflow from feline oropharyngeal swab collection through bacterial identification, antimicrobial profiling, biofilm and virulence testing, whole-genome sequencing, and data analysis" loading="lazy" />
+            <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-workflow.jpg" aria-label="Enlarge thesis experimental workflow figure">
+              <img src="assets/images/thesis-workflow.jpg" alt="Experimental workflow from feline swab collection through identification, phenotypic profiling, whole-genome sequencing, and comparative analysis" loading="lazy" />
             </button>
-            <figcaption><strong>Figure 1.</strong> Experimental design and integrated laboratory and genomic workflow.</figcaption>
+            <figcaption><strong>Figure 1.</strong> End-to-end experimental workflow integrating wet-lab microbiology and whole-genome bioinformatics.</figcaption>
           </figure>
-        </section>
 
-        <section class="case-section" id="case-sec-3">
-          <div class="case-section-heading"><span>03</span><h4>Isolation and molecular confirmation</h4></div>
-          <div class="case-detail-grid">
-            <div class="case-detail-card">
-              <strong>Dhaka</strong><span>15 / 72 positive</span><small>20.83% isolation rate</small>
-            </div>
-            <div class="case-detail-card">
-              <strong>Mymensingh</strong><span>9 / 40 positive</span><small>22.50% isolation rate</small>
-            </div>
-          </div>
-          <p>
-            Overall, 24 of 112 samples yielded confirmed <em>K. pneumoniae</em> (21.43%). The isolates showed characteristic cultural and biochemical reactions and produced the expected PCR amplicons for 16S rRNA, <em>rpoB</em>, and <em>khe</em>. The sampling design was clinic-based; the isolation rate should not be interpreted as national feline prevalence.
-          </p>
           <div class="case-figure-grid">
             <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-sample-distribution.jpg" data-caption="Figure 2. Sample distribution and overall isolation rate." aria-label="Enlarge sample distribution chart">
-                <img src="assets/images/thesis-sample-distribution.jpg" alt="Chart showing 72 cat samples and 15 confirmed isolates from Dhaka, 40 samples and 9 isolates from Mymensingh, and an overall isolation rate of 21.43 percent" loading="lazy" />
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-sample-distribution.jpg" aria-label="Enlarge sample distribution chart">
+                <img src="assets/images/thesis-sample-distribution.jpg" alt="Sample distribution across Dhaka and Mymensingh veterinary clinics" loading="lazy" />
               </button>
-              <figcaption><strong>Figure 2.</strong> Sample distribution and overall isolation rate.</figcaption>
+              <figcaption><strong>Figure 2.</strong> Study sampling distribution across Dhaka and Mymensingh.</figcaption>
             </figure>
             <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-culture-characteristics.jpg" data-caption="Figure 3. Cultural characteristics on different media." aria-label="Enlarge bacterial culture plate images">
-                <img src="assets/images/thesis-culture-characteristics.jpg" alt="Klebsiella pneumoniae colony characteristics on nutrient agar, MacConkey agar, and blood agar" loading="lazy" />
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-culture-characteristics.jpg" aria-label="Enlarge bacterial culture plate images">
+                <img src="assets/images/thesis-culture-characteristics.jpg" alt="Klebsiella pneumoniae colony morphology on nutrient, MacConkey, and blood agar" loading="lazy" />
               </button>
-              <figcaption><strong>Figure 3.</strong> Cultural characteristics on different media.</figcaption>
+              <figcaption><strong>Figure 3.</strong> Cultural morphology on selective and differential media.</figcaption>
             </figure>
             <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-pcr-16s.jpg" data-caption="Figure 4. PCR amplification of 16S rRNA (787 bp)." aria-label="Enlarge 16S rRNA PCR gel figure">
-                <img src="assets/images/thesis-pcr-16s.jpg" alt="Agarose gel showing PCR amplification of the 16S rRNA gene with the expected 787 base-pair amplicon" loading="lazy" />
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-pcr-16s.jpg" aria-label="Enlarge 16S rRNA PCR gel figure">
+                <img src="assets/images/thesis-pcr-16s.jpg" alt="Agarose gel electrophoresis showing 16S rRNA PCR amplification" loading="lazy" />
               </button>
-              <figcaption><strong>Figure 4.</strong> PCR amplification of 16S rRNA (787 bp).</figcaption>
+              <figcaption><strong>Figure 4.</strong> Molecular confirmation via 16S rRNA PCR amplification.</figcaption>
             </figure>
           </div>
-        </section>
 
-        <section class="case-section" id="case-sec-4">
-          <div class="case-section-heading"><span>04</span><h4>Antimicrobial susceptibility and MDR profile</h4></div>
-          <p>
-            Antimicrobial susceptibility was tested against nine agents using the Kirby–Bauer disk diffusion method. Eight antibiotics were interpreted using applicable CLSI M100-2026 Enterobacterales breakpoints. Fosfomycin was excluded from categorical interpretation, MDR classification, and MARI calculation because appropriate <em>K. pneumoniae</em> criteria were unavailable.
-          </p>
-          <div class="case-highlight-grid">
-            <div class="case-highlight"><strong>37.50%</strong><span>Highest resistance: ceftriaxone</span></div>
-            <div class="case-highlight"><strong>33.33%</strong><span>Resistance to gentamicin</span></div>
-            <div class="case-highlight"><strong>70.83%</strong><span>Gentamicin non-susceptibility (I + R)</span></div>
-            <div class="case-highlight"><strong>0</strong><span>Meropenem-resistant isolates; 3 were intermediate</span></div>
-          </div>
-          <p>
-            When intermediate and resistant categories were combined, non-susceptibility was 50.00% for ceftriaxone and ciprofloxacin. Eleven isolates (45.8%) met the study's MDR definition: non-susceptibility to at least one agent in three or more antimicrobial categories. MARI values ranged from 0.000 to 0.500 (mean 0.208).
-          </p>
+          <span class="case-overline" style="margin-top: 1.35rem;">B. ANTIMICROBIAL SUSCEPTIBILITY, BIOFILM &amp; VIRULENCE SCREENING</span>
           <div class="case-figure-grid">
             <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-ast-disk-diffusion.jpg" data-caption="Figure 5. Representative antimicrobial susceptibility test plate." aria-label="Enlarge representative antibiotic disk diffusion plate">
-                <img src="assets/images/thesis-ast-disk-diffusion.jpg" alt="Representative Kirby-Bauer antibiotic susceptibility test plate with antimicrobial discs and inhibition zones" loading="lazy" />
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-ast-disk-diffusion.jpg" aria-label="Enlarge representative antibiotic disk diffusion plate">
+                <img src="assets/images/thesis-ast-disk-diffusion.jpg" alt="Representative Kirby-Bauer disk diffusion antimicrobial susceptibility plate" loading="lazy" />
               </button>
-              <figcaption><strong>Figure 5.</strong> Representative antimicrobial susceptibility test plate.</figcaption>
+              <figcaption><strong>Figure 5.</strong> Representative Kirby–Bauer disk diffusion assay plate.</figcaption>
             </figure>
             <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-antibiogram-resistance.jpg" data-caption="Figure 6. Antibiotic-wise susceptibility and resistance profile." aria-label="Enlarge antibiotic resistance percentage chart">
-                <img src="assets/images/thesis-antibiogram-resistance.jpg" alt="Stacked bar chart of susceptible, intermediate, and resistant categories for eight antimicrobial agents" loading="lazy" />
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-antibiogram-resistance.jpg" aria-label="Enlarge antibiotic susceptibility overview chart">
+                <img src="assets/images/thesis-antibiogram-resistance.jpg" alt="Antibiogram overview across tested antimicrobial classes" loading="lazy" />
               </button>
-              <figcaption><strong>Figure 6.</strong> Antibiotic-wise susceptibility and resistance profile.</figcaption>
+              <figcaption><strong>Figure 6.</strong> Antimicrobial susceptibility profile across tested agents.</figcaption>
             </figure>
             <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-mdr-distribution.jpg" data-caption="Figure 7. MDR and non-MDR isolate distribution." aria-label="Enlarge MDR distribution chart">
-                <img src="assets/images/thesis-mdr-distribution.jpg" alt="Donut chart showing 11 MDR isolates, 45.8 percent, and 13 non-MDR isolates, 54.2 percent, among 24 isolates" loading="lazy" />
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-mdr-distribution.jpg" aria-label="Enlarge MDR classification overview">
+                <img src="assets/images/thesis-mdr-distribution.jpg" alt="Overview of multidrug-resistant versus non-MDR isolate distribution" loading="lazy" />
               </button>
-              <figcaption><strong>Figure 7.</strong> MDR and non-MDR isolate distribution.</figcaption>
+              <figcaption><strong>Figure 7.</strong> Multidrug-resistance (MDR) classification overview.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-biofilm-plate.jpg" aria-label="Enlarge Congo red agar biofilm plate">
+                <img src="assets/images/thesis-biofilm-plate.jpg" alt="Congo red agar plate demonstrating biofilm-associated colony phenotype" loading="lazy" />
+              </button>
+              <figcaption><strong>Figure 8.</strong> Phenotypic biofilm screening on Congo red agar.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-biofilm-profile.jpg" aria-label="Enlarge biofilm screening summary">
+                <img src="assets/images/thesis-biofilm-profile.jpg" alt="Summary of biofilm-associated versus non-producer phenotypes" loading="lazy" />
+              </button>
+              <figcaption><strong>Figure 9.</strong> Biofilm-producing phenotype distribution.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-virulence-heatmap.jpg" aria-label="Enlarge virulence gene presence-absence heatmap">
+                <img src="assets/images/thesis-virulence-heatmap.jpg" alt="Presence-absence heatmap of screened virulence-associated genes across isolates" loading="lazy" />
+              </button>
+              <figcaption><strong>Figure 10.</strong> Virulence-associated gene screening heatmap.</figcaption>
             </figure>
           </div>
-        </section>
 
-        <section class="case-section" id="case-sec-5">
-          <div class="case-section-heading"><span>05</span><h4>Biofilm and virulence-associated genes</h4></div>
-          <div class="case-detail-grid">
-            <div class="case-detail-card"><strong>16 / 24</strong><span>Biofilm-associated phenotype</span><small>66.7% by Congo red agar screening</small></div>
-            <div class="case-detail-card"><strong>8 / 24</strong><span>Non-producer phenotype</span><small>33.3% by Congo red agar screening</small></div>
-          </div>
-          <p>
-            PCR screening detected <em>uge</em> in 21 isolates (87.5%), <em>mrkD</em> in 19 (79.2%), and <em>kfu</em> in 7 (29.2%). The <em>rmpA</em> gene was not detected in any of the 24 isolates. Congo red agar findings represent qualitative biofilm-associated colony phenotypes; gene detection alone does not establish functional expression or pathogenic potential.
-          </p>
+          <span class="case-overline" style="margin-top: 1.35rem;">C. WHOLE-GENOME CHARACTERIZATION &amp; COMPARATIVE PHYLOGENOMICS</span>
           <div class="case-figure-grid">
             <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-biofilm-plate.jpg" data-caption="Figure 8. Congo red agar plate showing biofilm-associated colonies." aria-label="Enlarge Congo red agar biofilm plate">
-                <img src="assets/images/thesis-biofilm-plate.jpg" alt="Congo red agar plate showing dark black colony morphology associated with biofilm-producing Klebsiella pneumoniae" loading="lazy" />
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-ani-comparison.jpg" aria-label="Enlarge ANI species confirmation chart">
+                <img src="assets/images/thesis-ani-comparison.jpg" alt="Average nucleotide identity comparison confirming Klebsiella pneumoniae species identity" loading="lazy" />
               </button>
-              <figcaption><strong>Figure 8.</strong> Congo red agar plate showing biofilm-associated colonies.</figcaption>
+              <figcaption><strong>Figure 11.</strong> Average Nucleotide Identity (ANI) species confirmation.</figcaption>
             </figure>
             <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-biofilm-profile.jpg" data-caption="Figure 9. Biofilm screening profile." aria-label="Enlarge biofilm screening profile chart">
-                <img src="assets/images/thesis-biofilm-profile.jpg" alt="Biofilm profile chart showing 16 biofilm producers and 8 non-producers among 24 confirmed isolates" loading="lazy" />
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-circular-genome-map.jpg" aria-label="Enlarge circular genome map">
+                <img src="assets/images/thesis-circular-genome-map.jpg" alt="Circular genome map of representative feline Klebsiella pneumoniae isolate" loading="lazy" />
               </button>
-              <figcaption><strong>Figure 9.</strong> Biofilm screening profile.</figcaption>
+              <figcaption><strong>Figure 12.</strong> Circular genome architecture of the sequenced isolate.</figcaption>
             </figure>
             <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-virulence-heatmap.jpg" data-caption="Figure 10. Distribution of selected virulence-associated genes." aria-label="Enlarge virulence gene heatmap">
-                <img src="assets/images/thesis-virulence-heatmap.jpg" alt="Heatmap showing presence and absence of mrkD, uge, kfu, and rmpA among 24 Klebsiella pneumoniae isolates" loading="lazy" />
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-mlst-profile.jpg" aria-label="Enlarge MLST allele profile">
+                <img src="assets/images/thesis-mlst-profile.jpg" alt="Seven-locus MLST allele profile" loading="lazy" />
               </button>
-              <figcaption><strong>Figure 10.</strong> Distribution of selected virulence-associated genes.</figcaption>
+              <figcaption><strong>Figure 13.</strong> Seven-locus MLST sequence typing profile.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-amr-genome-map.jpg" aria-label="Enlarge AMR genomic features map">
+                <img src="assets/images/thesis-amr-genome-map.jpg" alt="Circular genome map highlighting antimicrobial resistance determinants" loading="lazy" />
+              </button>
+              <figcaption><strong>Figure 14.</strong> Genomic mapping of resistance-associated determinants.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-fastani-heatmap.jpg" aria-label="Enlarge FastANI similarity heatmap">
+                <img src="assets/images/thesis-fastani-heatmap.jpg" alt="FastANI similarity heatmap comparing closest Bangladesh-associated genomes" loading="lazy" />
+              </button>
+              <figcaption><strong>Figure 15.</strong> FastANI similarity clustering with regional genomes.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-core-snp-phylogeny.jpg" aria-label="Enlarge circular core SNP phylogenetic tree">
+                <img src="assets/images/thesis-core-snp-phylogeny.jpg" alt="Circular core-genome SNP phylogenetic tree of Bangladesh-associated Klebsiella pneumoniae" loading="lazy" />
+              </button>
+              <figcaption><strong>Figure 16.</strong> Core-genome SNP phylogenetic placement.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-circular-genome-comparison.jpg" aria-label="Enlarge circular comparative genome visualization">
+                <img src="assets/images/thesis-circular-genome-comparison.jpg" alt="Circular comparative genome alignment against closely related regional strains" loading="lazy" />
+              </button>
+              <figcaption><strong>Figure 17.</strong> Circular genome alignment with related regional strains.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-genome-synteny.jpg" aria-label="Enlarge comparative genome synteny visualization">
+                <img src="assets/images/thesis-genome-synteny.jpg" alt="Multi-genome linear synteny comparison showing conserved and variable genomic blocks" loading="lazy" />
+              </button>
+              <figcaption><strong>Figure 18.</strong> Multi-genome linear synteny comparison.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <button type="button" class="case-figure-trigger" data-img="assets/images/thesis-pairwise-genome-synteny.jpg" aria-label="Enlarge pairwise whole-genome synteny visualization">
+                <img src="assets/images/thesis-pairwise-genome-synteny.jpg" alt="Pairwise whole-genome synteny alignment" loading="lazy" />
+              </button>
+              <figcaption><strong>Figure 19.</strong> Pairwise whole-genome synteny alignment.</figcaption>
             </figure>
           </div>
-        </section>
-
-        <section class="case-section" id="case-sec-6">
-          <div class="case-section-heading"><span>06</span><h4>Whole-genome sequencing and genomic characterization</h4></div>
-          <p>
-            One representative isolate, KPN-MG2 (strain KPN_LAM_BAU_01), was sequenced using Illumina NextSeq 2000. The draft genome was 5,237,592 bp across 109 contigs, with 98.5% BUSCO completeness; NCBI PGAP annotated 5,183 genes. Genome-based typing identified sequence type ST1962, capsular locus KL14/K14, and O-antigen locus OL3γ/O3γ.
-          </p>
-          <div class="case-genome-stats">
-            <div><span>Genome size</span><strong class="mono-text">5,237,592 bp</strong></div>
-            <div><span>Assembly</span><strong class="mono-text">109 contigs</strong></div>
-            <div><span>BUSCO completeness</span><strong class="mono-text">98.5%</strong></div>
-            <div><span>Annotated genes</span><strong class="mono-text">5,183</strong></div>
-            <div><span>Sequence type</span><strong class="mono-text">ST1962</strong></div>
-            <div><span>Capsule / O-antigen</span><strong class="mono-text">KL14 / OL3γ</strong></div>
-          </div>
-          <p>
-            AMR screening identified SHV-family β-lactamase, <em>oqxA/oqxB</em>, and <em>fosA</em>-associated determinants. PointFinder reported mutations involving <em>acrR</em>, <em>ompK36</em>, and <em>ompK37</em>. Virulence screening identified 66 hits representing 65 unique genes, but major hypervirulence-associated determinants were not detected. No known plasmid replicons were identified; six insertion sequence-associated hits represented five distinct mobile genetic element types.
-          </p>
-          <div class="case-figure-grid">
-            <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-ani-comparison.jpg" data-caption="Figure 11. ANI-based species confirmation." aria-label="Enlarge average nucleotide identity comparison">
-                <img src="assets/images/thesis-ani-comparison.jpg" alt="Average nucleotide identity comparison showing 99.14 percent for Klebsiella pneumoniae, 94.76 percent for Klebsiella variicola, and 93.73 percent for Klebsiella quasipneumoniae" loading="lazy" />
-              </button>
-              <figcaption><strong>Figure 11.</strong> ANI-based species confirmation.</figcaption>
-            </figure>
-            <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-circular-genome-map.jpg" data-caption="Figure 12. Circular genome map of KPN_LAM_BAU_01." aria-label="Enlarge circular genome map">
-                <img src="assets/images/thesis-circular-genome-map.jpg" alt="Circular genome map of Klebsiella pneumoniae KPN_LAM_BAU_01, sequence type ST1962" loading="lazy" />
-              </button>
-              <figcaption><strong>Figure 12.</strong> Circular genome map of KPN_LAM_BAU_01.</figcaption>
-            </figure>
-            <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-mlst-profile.jpg" data-caption="Figure 13. Seven-locus MLST profile (ST1962)." aria-label="Enlarge MLST allele profile">
-                <img src="assets/images/thesis-mlst-profile.jpg" alt="Seven-locus MLST allele profile identifying sequence type ST1962 with a perfect score of 100" loading="lazy" />
-              </button>
-              <figcaption><strong>Figure 13.</strong> Seven-locus MLST profile (ST1962).</figcaption>
-            </figure>
-            <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-amr-genome-map.jpg" data-caption="Figure 14. AMR-associated genomic features." aria-label="Enlarge AMR-associated genomic features map">
-                <img src="assets/images/thesis-amr-genome-map.jpg" alt="Circular genome map showing antimicrobial resistance-associated genomic features identified in KPN_LAM_BAU_01" loading="lazy" />
-              </button>
-              <figcaption><strong>Figure 14.</strong> AMR-associated genomic features.</figcaption>
-            </figure>
-          </div>
-        </section>
-
-        <section class="case-section" id="case-sec-7">
-          <div class="case-section-heading"><span>07</span><h4>Comparative genomics and interpretation</h4></div>
-          <p>
-            Comparative analysis included 1,349 publicly available Bangladesh-associated <em>K. pneumoniae</em> genomes plus the study isolate, forming a 1,350-genome dataset. KPN_LAM_BAU_01 was the only feline-associated genome identified in the reported dataset, and ST1962 was not detected among the external comparison genomes. FastANI showed high nucleotide similarity to selected Bangladesh-associated genomes, while core-genome SNP differences indicated substantial genetic differentiation. The analysis did not provide evidence of recent clonal transmission or establish direct epidemiological links.
-          </p>
-          <div class="case-figure-grid">
-            <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-fastani-heatmap.jpg" data-caption="Figure 15. FastANI similarity heatmap of 100 closest genomes." aria-label="Enlarge FastANI similarity heatmap">
-                <img src="assets/images/thesis-fastani-heatmap.jpg" alt="FastANI similarity heatmap comparing KPN_LAM_BAU_01 with the 100 closest Bangladesh-associated Klebsiella pneumoniae genomes" loading="lazy" />
-              </button>
-              <figcaption><strong>Figure 15.</strong> FastANI similarity heatmap of 100 closest genomes.</figcaption>
-            </figure>
-            <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-core-snp-phylogeny.jpg" data-caption="Figure 16. Core SNP phylogenetic relationship." aria-label="Enlarge circular core SNP phylogenetic tree">
-                <img src="assets/images/thesis-core-snp-phylogeny.jpg" alt="Circular core SNP phylogenetic tree showing the relationship of KPN_LAM_BAU_01 with Bangladesh-associated Klebsiella pneumoniae genomes" loading="lazy" />
-              </button>
-              <figcaption><strong>Figure 16.</strong> Core SNP phylogenetic relationship.</figcaption>
-            </figure>
-            <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-circular-genome-comparison.jpg" data-caption="Figure 17. Circular comparison with five related genomes." aria-label="Enlarge circular comparative genome visualization">
-                <img src="assets/images/thesis-circular-genome-comparison.jpg" alt="Circular genome comparison of KPN_LAM_BAU_01 with five closely related Klebsiella pneumoniae genomes" loading="lazy" />
-              </button>
-              <figcaption><strong>Figure 17.</strong> Circular comparison with five related genomes.</figcaption>
-            </figure>
-            <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-genome-synteny.jpg" data-caption="Figure 18. Comparative genome synteny." aria-label="Enlarge comparative genome synteny visualization">
-                <img src="assets/images/thesis-genome-synteny.jpg" alt="Linear genome synteny comparison showing conserved and variable regions across related Klebsiella pneumoniae genomes" loading="lazy" />
-              </button>
-              <figcaption><strong>Figure 18.</strong> Comparative genome synteny.</figcaption>
-            </figure>
-            <figure class="case-figure">
-              <button type="button" class="case-figure-trigger" data-gallery="thesis" data-img="assets/images/thesis-pairwise-genome-synteny.jpg" data-caption="Figure 19. Pairwise whole-genome synteny comparison." aria-label="Enlarge pairwise whole-genome synteny visualization">
-                <img src="assets/images/thesis-pairwise-genome-synteny.jpg" alt="Pairwise whole-genome synteny comparison between KPN_LAM_BAU_01 and a related Bangladesh-associated isolate" loading="lazy" />
-              </button>
-              <figcaption><strong>Figure 19.</strong> Pairwise whole-genome synteny comparison.</figcaption>
-            </figure>
-          </div>
-        </section>
-
-        <section class="case-section" id="case-sec-8">
-          <div class="case-section-heading"><span>08</span><h4>Conclusions and One Health significance</h4></div>
-          <p>
-            The study confirmed feline oropharyngeal carriage of <em>K. pneumoniae</em> in the investigated clinic-attending cat population and documented diverse antimicrobial susceptibility patterns, MDR isolates, biofilm-associated phenotypes, and selected virulence genes. Genome sequencing characterized one representative ST1962 isolate and identified resistance-associated features. The findings support including companion animals in One Health AMR surveillance, while not establishing direct cat-to-human transmission.
-          </p>
         </section>
       </div>
     </div>
@@ -1241,7 +1040,7 @@
           <button type="button" class="btn-primary-cv" id="printPortfolioBtn">
             Print / Save Portfolio Summary as PDF
           </button>
-          <button type="button" class="btn-secondary-outline" data-close-modal="cvModal">
+          <button type="button" class="btn-secondary" data-close-modal="cvModal">
             Close
           </button>
         </div>
@@ -1249,27 +1048,11 @@
     </div>
   </div>
 
-  <!-- Interactive Lightbox Modal with Prev/Next Navigation -->
-  <div class="modal-overlay lightbox-overlay" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Enlarged photograph viewer" hidden>
+  <!-- Clean Captionless Photo Lightbox Modal -->
+  <div class="modal-overlay" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Enlarged photograph viewer" hidden>
     <div class="lightbox-dialog">
-      <div class="lightbox-toolbar">
-        <span class="lightbox-counter mono-text" id="lightboxCounter"></span>
-        <button type="button" class="lightbox-close" data-close-modal="lightboxModal" aria-label="Close image viewer">&times;</button>
-      </div>
-      <div class="lightbox-stage">
-        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image" hidden>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <polyline points="15 18 9 12 15 6"></polyline>
-          </svg>
-        </button>
-        <img id="lightboxImg" src="" alt="" />
-        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image" hidden>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <polyline points="9 18 15 12 9 6"></polyline>
-          </svg>
-        </button>
-      </div>
-      <p class="lightbox-caption" id="lightboxCaption" hidden></p>
+      <button type="button" class="lightbox-close" data-close-modal="lightboxModal" aria-label="Close image viewer">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
     </div>
   </div>
 
